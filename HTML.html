@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var msg ="Tralaledon"
+        document.write("My favourite Italian Brainrot is "+msg+ "."+"<br>")
+        document.write("My favourite Italian Brainrot in upper case is "+msg.toUpperCase()+ "."+"<br>")
+        document.write("My favourite Italian Brainrot in lower case is "+msg.toLowerCase()+ "."+"<br>")
+        document.write("My favourite Italian Brainrot starts with capital T. "+msg.startsWith("T")+ "<br>")
+        document.write("My favourite Italian Brainrot starts with small t. "+msg.startsWith("t")+ "<br>")
+        var patt = new RegExp ("Ledon")
+        document.write("Does my message contain Ledon?"+patt.test(msg)+"<br>")
+        var patt = new RegExp ("Leon")
+        document.write("Does my message contain Leon?"+patt.test(msg)+"<br>")
+    </script>
+</body>
+</html>
